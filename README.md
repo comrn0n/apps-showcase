@@ -1,10 +1,19 @@
-# Apps Showcase
+# Daily Usage — Landing Page
 
-Dashboard simples para expor meus aplicativos. Feito em **HTML + CSS + JavaScript puro** (sem build step), pronto para publicar no **Vercel**.
+Página de apresentação do app **Daily Usage** (Android), feita em **HTML + CSS + JavaScript puro** (sem build step), pronta para publicar no **Vercel**.
+
+## Estrutura
+
+| Arquivo | Função |
+| --- | --- |
+| `index.html` | Estrutura da página (header, hero, recursos, privacidade, instalação, rodapé) |
+| `styles.css` | Estilos + tema claro/escuro (cores do app) |
+| `main.js` | Renderiza os cards de recursos/passos e controla o tema |
+| `favicon.svg` | Ícone do app |
+
+Para atualizar **textos, versão, recursos ou passos de instalação**, edite os arrays `FEATURES` e `STEPS` no `main.js`, e os textos fixos no `index.html`.
 
 ## Como rodar localmente
-
-Basta abrir o `index.html` no navegador, ou servir a pasta com qualquer servidor estático:
 
 ```bash
 # dentro da pasta apps-showcase
@@ -17,14 +26,14 @@ python3 -m http.server 8080
 
 ### Opção A — Arrastar e soltar (mais rápido)
 1. Acesse https://vercel.com/new
-2. Arraste a pasta `apps-showcase` para a página (ou clique em **Browse** e selecione a pasta).
+2. Arraste a pasta `apps-showcase` para a página (ou clique em **Browse**).
 3. O Vercel detecta o site estático automaticamente (sem build command).
-4. Clique em **Deploy**. Pronto.
+4. Clique em **Deploy**.
 
-### Opção B — Via Git (recomendado, para atualizar com `git push`)
+### Opção B — Via Git (recomendado)
 1. Suba esta pasta para um repositório no GitHub.
 2. Em https://vercel.com/new, clique em **Import** e escolha o repositório.
-3. Framework preset: **Other** (ou "Static"). Build command: *(vazio)*. Output directory: `.` (ou deixe vazio).
+3. Framework preset: **Other** (ou "Static"). Build command: *(vazio)*. Output directory: `.`.
 4. Clique em **Deploy**. Cada `git push` gera um novo deploy automaticamente.
 
 ### Opção C — Via CLI
@@ -36,33 +45,9 @@ vercel --prod   # para produção
 
 > O arquivo `vercel.json` incluído é opcional e apenas ativa `cleanUrls`.
 
-## Como adicionar um novo app
-
-Edite o arquivo `apps-data.js` e adicione um objeto na lista `APPS`:
-
-```js
-{
-  id: "meu-app",
-  name: "Meu App",
-  tagline: "Uma frase curta de destaque",
-  description: "Descrição completa do app.",
-  version: "1.0",
-  platform: "Android 8.0+",
-  accent: "#5B5BF0",
-  icon: "daily-usage",   // ou deixe vazio para o ícone genérico
-  tags: ["Android", "Widget"],
-  links: {
-    github: "https://github.com/usuario/meu-app",
-    download: "https://github.com/usuario/meu-app/releases"
-  }
-}
-```
-
-Os textos do site (nome, autor, GitHub, descrição) ficam em `CONFIG`, no mesmo arquivo.
-
 ## Identidade visual
 
-A paleta segue as cores do app **Daily Usage**:
+A paleta segue as cores do **Daily Usage**:
 
 | Elemento | Tema claro | Tema escuro |
 | --- | --- | --- |
