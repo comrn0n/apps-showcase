@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apps · Showcase</title>
+  <meta name="description" content="Portfólio dos meus aplicativos e projetos." />
+  <meta name="theme-color" content="#F4F6FB" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0F1320" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#apps">Pular para os apps</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Início">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+            <rect x="3" y="3" width="8" height="8" rx="2.6"></rect>
+            <rect x="13" y="3" width="8" height="8" rx="2.6" opacity="0.5"></rect>
+            <rect x="3" y="13" width="8" height="8" rx="2.6" opacity="0.5"></rect>
+            <rect x="13" y="13" width="8" height="8" rx="2.6"></rect>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-config="siteName">Apps</span>
+          <span class="brand-tagline" data-config="tagline">Portfólio</span>
+        </span>
+      </a>
+
+      <nav class="header-nav">
+        <a class="nav-link" href="#apps">Apps</a>
+        <a class="nav-link nav-github" data-config="github" href="https://github.com/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+          </svg>
+          GitHub
+        </a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="hero-eyebrow">Portfólio · Apps</p>
+        <h1 class="hero-title">Apps que eu crio<span class="accent-dot">.</span></h1>
+        <p class="hero-subtitle" data-config="description">Um lugar para conhecer e baixar os aplicativos que eu desenvolvo.</p>
+      </div>
+    </section>
+
+    <section class="apps-section" id="apps">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Apps</h2>
+          <span class="section-count" id="appCount"></span>
+        </div>
+        <div class="apps-grid" id="appsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="year"></span> <span data-config="author"></span> · Todos os direitos reservados</p>
+      <a class="footer-link" data-config="github" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="apps-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
