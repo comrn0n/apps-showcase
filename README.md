@@ -61,4 +61,4 @@ O tema claro/escuro é detectado automaticamente e também pode ser alternado pe
 
 ## Idiomas
 
-O site está disponível nos idiomas do app: **Português, English, Español e Français**. A detecção é automática (pelo idioma do navegador) e também há um seletor no cabeçalho com a opção **Auto**.
+O site está disponível nos idiomas do app: **Português, English, Español e Français**. A detecção é automática, a partir do idioma/região do navegador da pessoa.

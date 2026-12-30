@@ -14,7 +14,8 @@
     week: '<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>',
     settings: '<line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>',
     bell: '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>',
-    lock: '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>'
+    lock: '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+    zap: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>'
   };
 
   var FEATURES = [
@@ -24,7 +25,8 @@
     { icon: "week", title: "feat.week.title", text: "feat.week.text" },
     { icon: "settings", title: "feat.settings.title", text: "feat.settings.text" },
     { icon: "bell", title: "feat.bell.title", text: "feat.bell.text" },
-    { icon: "lock", title: "feat.lock.title", text: "feat.lock.text" }
+    { icon: "lock", title: "feat.lock.title", text: "feat.lock.text" },
+    { icon: "zap", title: "feat.realtime.title", text: "feat.realtime.text" }
   ];
 
   var STEPS = [
@@ -50,19 +52,21 @@
       "features.title": "Recursos",
       "features.subtitle": "Tudo o que o Daily Usage oferece para você entender seu uso de tela.",
       "feat.widget.title": "Widgets em 3 tamanhos",
-      "feat.widget.text": "Pequeno (2×1), Médio (2×2) e Grande (4×2), redimensionáveis, com tempo de tela, desbloqueios e barra de limite diário.",
+      "feat.widget.text": "Três tamanhos redimensionáveis com tempo de tela, desbloqueios e barra de limite.",
       "feat.limit.title": "Limite diário inteligente",
-      "feat.limit.text": "Defina de 2h a 8h e veja a barra mudar de cor (verde, amarela, vermelha), com aviso ao exceder o limite.",
+      "feat.limit.text": "Barra que muda de cor (verde, amarela, vermelha) e avisa ao exceder o limite.",
       "feat.day.title": "Aba Diário",
-      "feat.day.text": "Tempo total de tela, primeiro desbloqueio, períodos do dia (Madrugada, Manhã, Tarde, Noite) e lista de apps usados.",
+      "feat.day.text": "Tempo total, desbloqueios, períodos do dia e lista de apps.",
       "feat.week.title": "Aba Semanal",
-      "feat.week.text": "Comparação justa com a semana anterior, gráficos interativos, ritmo acumulado e grade de consistência no mês.",
+      "feat.week.text": "Comparação com a semana anterior e gráficos interativos.",
       "feat.settings.title": "Aba Configuração",
-      "feat.settings.text": "Tema (automático/claro/escuro), idioma (PT/EN/ES/FR), notificações e personalização do widget com prévia ao vivo.",
+      "feat.settings.text": "Tema, idioma, notificações e personalização do widget.",
       "feat.bell.title": "Notificações inteligentes",
-      "feat.bell.text": "Avisos de novas atualizações e resumo semanal toda segunda-feira às 8h.",
+      "feat.bell.text": "Resumo semanal e avisos de novas versões.",
       "feat.lock.title": "Privacidade local",
-      "feat.lock.text": "Todos os dados de uso são processados e salvos somente no seu aparelho.",
+      "feat.lock.text": "Dados processados e salvos só no aparelho.",
+      "feat.realtime.title": "Atualização em tempo real",
+      "feat.realtime.text": "Widget atualiza ao ligar, desligar ou desbloquear a tela.",
       "install.title": "Como instalar",
       "install.subtitle": "Em poucos passos você começa a acompanhar seu uso de tela.",
       "install.cta": "Baixar Daily Usage",
@@ -92,19 +96,21 @@
       "features.title": "Features",
       "features.subtitle": "Everything Daily Usage offers to help you understand your screen usage.",
       "feat.widget.title": "Widgets in 3 sizes",
-      "feat.widget.text": "Small (2×1), Medium (2×2) and Large (4×2), resizable, with screen time, unlocks and a daily limit bar.",
+      "feat.widget.text": "Three resizable sizes with screen time, unlocks and a limit bar.",
       "feat.limit.title": "Smart daily limit",
-      "feat.limit.text": "Set from 2h to 8h and watch the bar change color (green, yellow, red), with a warning when you exceed the limit.",
+      "feat.limit.text": "Bar changes color (green, yellow, red) and warns when you exceed the limit.",
       "feat.day.title": "Daily tab",
-      "feat.day.text": "Total screen time, first unlock, periods of the day (Early morning, Morning, Afternoon, Night) and the list of apps used.",
+      "feat.day.text": "Total time, unlocks, periods of the day and app list.",
       "feat.week.title": "Weekly tab",
-      "feat.week.text": "Fair comparison with the previous week, interactive charts, accumulated pace and a monthly consistency grid.",
+      "feat.week.text": "Comparison with the previous week and interactive charts.",
       "feat.settings.title": "Settings tab",
-      "feat.settings.text": "Theme (automatic/light/dark), language (PT/EN/ES/FR), notifications and widget customization with live preview.",
+      "feat.settings.text": "Theme, language, notifications and widget customization.",
       "feat.bell.title": "Smart notifications",
-      "feat.bell.text": "New update alerts and a weekly summary every Monday at 8 AM.",
+      "feat.bell.text": "Weekly summary and new version alerts.",
       "feat.lock.title": "Local privacy",
-      "feat.lock.text": "All usage data is processed and stored only on your device.",
+      "feat.lock.text": "Data processed and stored only on your device.",
+      "feat.realtime.title": "Real-time updates",
+      "feat.realtime.text": "Widget updates when the screen turns on, off or is unlocked.",
       "install.title": "How to install",
       "install.subtitle": "In a few steps you can start tracking your screen usage.",
       "install.cta": "Download Daily Usage",
@@ -134,19 +140,21 @@
       "features.title": "Funciones",
       "features.subtitle": "Todo lo que Daily Usage ofrece para ayudarte a entender tu uso de pantalla.",
       "feat.widget.title": "Widgets en 3 tamaños",
-      "feat.widget.text": "Pequeño (2×1), Mediano (2×2) y Grande (4×2), redimensionables, con tiempo de pantalla, desbloqueos y barra de límite diario.",
+      "feat.widget.text": "Tres tamaños redimensionables con tiempo de pantalla, desbloqueos y barra de límite.",
       "feat.limit.title": "Límite diario inteligente",
-      "feat.limit.text": "Define de 2h a 8h y mira la barra cambiar de color (verde, amarilla, roja), con aviso al superar el límite.",
+      "feat.limit.text": "Barra que cambia de color (verde, amarilla, roja) y avisa al superar el límite.",
       "feat.day.title": "Pestaña Diario",
-      "feat.day.text": "Tiempo total de pantalla, primer desbloqueo, periodos del día (Madrugada, Mañana, Tarde, Noche) y lista de apps usadas.",
+      "feat.day.text": "Tiempo total, desbloqueos, periodos del día y lista de apps.",
       "feat.week.title": "Pestaña Semanal",
-      "feat.week.text": "Comparación justa con la semana anterior, gráficos interactivos, ritmo acumulado y cuadrícula de consistencia mensual.",
+      "feat.week.text": "Comparación con la semana anterior y gráficos interactivos.",
       "feat.settings.title": "Pestaña Configuración",
-      "feat.settings.text": "Tema (automático/claro/oscuro), idioma (PT/EN/ES/FR), notificaciones y personalización del widget con vista previa en vivo.",
+      "feat.settings.text": "Tema, idioma, notificaciones y personalización del widget.",
       "feat.bell.title": "Notificaciones inteligentes",
-      "feat.bell.text": "Avisos de nuevas actualizaciones y resumen semanal cada lunes a las 8h.",
+      "feat.bell.text": "Resumen semanal y avisos de nuevas versiones.",
       "feat.lock.title": "Privacidad local",
-      "feat.lock.text": "Todos los datos de uso se procesan y guardan solo en tu dispositivo.",
+      "feat.lock.text": "Datos procesados y guardados solo en el dispositivo.",
+      "feat.realtime.title": "Actualización en tiempo real",
+      "feat.realtime.text": "El widget se actualiza al encender, apagar o desbloquear la pantalla.",
       "install.title": "Cómo instalar",
       "install.subtitle": "En pocos pasos empiezas a seguir tu uso de pantalla.",
       "install.cta": "Descargar Daily Usage",
@@ -176,19 +184,21 @@
       "features.title": "Fonctionnalités",
       "features.subtitle": "Tout ce que Daily Usage offre pour vous aider à comprendre votre usage d'écran.",
       "feat.widget.title": "Widgets en 3 tailles",
-      "feat.widget.text": "Petit (2×1), Moyen (2×2) et Grand (4×2), redimensionnables, avec temps d'écran, déverrouillages et barre de limite quotidienne.",
+      "feat.widget.text": "Trois tailles redimensionnables avec temps d'écran, déverrouillages et barre de limite.",
       "feat.limit.title": "Limite quotidienne intelligente",
-      "feat.limit.text": "Définissez de 2h à 8h et voyez la barre changer de couleur (vert, jaune, rouge), avec un avertissement en cas de dépassement.",
+      "feat.limit.text": "Barre qui change de couleur (vert, jaune, rouge) et avertit en cas de dépassement.",
       "feat.day.title": "Onglet Quotidien",
-      "feat.day.text": "Temps d'écran total, premier déverrouillage, périodes de la journée (Aube, Matin, Après-midi, Nuit) et liste des apps utilisées.",
+      "feat.day.text": "Temps total, déverrouillages, périodes de la journée et liste d'apps.",
       "feat.week.title": "Onglet Hebdomadaire",
-      "feat.week.text": "Comparaison équitable avec la semaine précédente, graphiques interactifs, rythme cumulé et grille de régularité mensuelle.",
+      "feat.week.text": "Comparaison avec la semaine précédente et graphiques interactifs.",
       "feat.settings.title": "Onglet Configuration",
-      "feat.settings.text": "Thème (automatique/clair/sombre), langue (PT/EN/ES/FR), notifications et personnalisation du widget avec aperçu en direct.",
+      "feat.settings.text": "Thème, langue, notifications et personnalisation du widget.",
       "feat.bell.title": "Notifications intelligentes",
-      "feat.bell.text": "Alertes de nouvelles mises à jour et résumé hebdomadaire chaque lundi à 8h.",
+      "feat.bell.text": "Résumé hebdomadaire et alertes de nouvelles versions.",
       "feat.lock.title": "Confidentialité locale",
-      "feat.lock.text": "Toutes les données d'usage sont traitées et enregistrées uniquement sur votre appareil.",
+      "feat.lock.text": "Données traitées et enregistrées uniquement sur l'appareil.",
+      "feat.realtime.title": "Mise à jour en temps réel",
+      "feat.realtime.text": "Le widget se met à jour à l'allumage, l'extinction ou le déverrouillage de l'écran.",
       "install.title": "Comment installer",
       "install.subtitle": "En quelques étapes, commencez à suivre votre usage d'écran.",
       "install.cta": "Télécharger Daily Usage",
@@ -250,27 +260,17 @@
   }
 
   /* --------------------------- Idioma -------------------------------- */
-  var LANG_KEY = "daily-usage-lang";
-  var langSelect = document.getElementById("langSelect");
-
   function detectLang() {
-    var nav = (navigator.language || navigator.userLanguage || "pt").toLowerCase();
-    var code = nav.slice(0, 2);
-    return SUPPORTED.indexOf(code) >= 0 ? code : "pt";
-  }
-
-  function getLang() {
-    try { return localStorage.getItem(LANG_KEY) || "auto"; }
-    catch (e) { return "auto"; }
-  }
-
-  function effectiveLang() {
-    var l = getLang();
-    return l === "auto" ? detectLang() : l;
+    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "pt"];
+    for (var i = 0; i < langs.length; i++) {
+      var code = String(langs[i]).toLowerCase().slice(0, 2);
+      if (SUPPORTED.indexOf(code) >= 0) return code;
+    }
+    return "pt";
   }
 
   function applyLang() {
-    var lang = effectiveLang();
+    var lang = detectLang();
     document.documentElement.setAttribute("lang", lang === "pt" ? "pt-BR" : lang);
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
@@ -283,16 +283,6 @@
 
     var steps = document.getElementById("stepsGrid");
     if (steps) steps.innerHTML = STEPS.map(function (s, i) { return renderStep(s, i, lang); }).join("");
-
-    if (langSelect) langSelect.value = getLang();
-  }
-
-  if (langSelect) {
-    langSelect.addEventListener("change", function () {
-      try { localStorage.setItem(LANG_KEY, langSelect.value); }
-      catch (e) { /* ignore */ }
-      applyLang();
-    });
   }
 
   /* --------------------------- Tema --------------------------------- */

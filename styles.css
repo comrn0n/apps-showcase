@@ -151,19 +151,6 @@ a { color: inherit; text-decoration: none; }
 .theme-toggle .icon { width: 18px; height: 18px; }
 .icon-moon { display: none; }
 
-.lang-select {
-  height: 40px;
-  padding: 0 8px;
-  border: 1px solid var(--border);
-  background: var(--card);
-  color: var(--text);
-  border-radius: 12px;
-  font-size: 13.5px;
-  font-weight: 500;
-  cursor: pointer;
-  font-family: inherit;
-}
-
 /* Botões */
 .btn {
   display: inline-flex;
