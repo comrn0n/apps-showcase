@@ -245,12 +245,46 @@ a { color: inherit; text-decoration: none; }
 
 .widget {
   width: 100%;
-  background: rgba(23, 26, 46, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  --w-bg: rgba(255, 255, 255, 0.85);
+  --w-border: rgba(20, 26, 43, 0.08);
+  --w-pill: #eef1f8;
+  --w-primary: #141a2b;
+  --w-secondary: #5f6780;
+  --w-accent: #5b5bf0;
+  --w-track: #dce1ef;
+
+  background: var(--w-bg);
+  border: 1px solid var(--w-border);
   border-radius: 20px;
   padding: 16px;
-  color: #ffffff;
+  color: var(--w-primary);
   font-family: system-ui, -apple-system, sans-serif;
+  box-shadow: 0 10px 28px rgba(20, 26, 43, 0.08);
+}
+
+/* Tema escuro (quando data-theme="dark" ou sistema em dark com data-theme="auto") */
+[data-theme="dark"] .widget {
+  --w-bg: rgba(23, 26, 46, 0.85);
+  --w-border: rgba(255, 255, 255, 0.08);
+  --w-pill: #262b4d;
+  --w-primary: #ffffff;
+  --w-secondary: #9aa2c7;
+  --w-accent: #7c7cff;
+  --w-track: #2d3359;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-theme="auto"] .widget {
+    --w-bg: rgba(23, 26, 46, 0.85);
+    --w-border: rgba(255, 255, 255, 0.08);
+    --w-pill: #262b4d;
+    --w-primary: #ffffff;
+    --w-secondary: #9aa2c7;
+    --w-accent: #7c7cff;
+    --w-track: #2d3359;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  }
 }
 
 .widget-head {
@@ -263,14 +297,14 @@ a { color: inherit; text-decoration: none; }
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #7c7cff;
+  background: var(--w-accent);
 }
 
 .widget-label {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: #9aa2c7;
+  color: var(--w-secondary);
 }
 
 .widget-time {
@@ -278,7 +312,7 @@ a { color: inherit; text-decoration: none; }
   font-size: 30px;
   font-weight: 600;
   line-height: 1.1;
-  color: #ffffff;
+  color: var(--w-primary);
 }
 
 .widget-pill {
@@ -288,24 +322,24 @@ a { color: inherit; text-decoration: none; }
   margin-top: 12px;
   padding: 5px 10px;
   border-radius: 999px;
-  background: #262b4d;
+  background: var(--w-pill);
 }
 
 .widget-lock {
   width: 12px;
   height: 12px;
-  color: #7c7cff;
+  color: var(--w-accent);
 }
 
 .widget-pill-num {
   font-size: 13px;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--w-primary);
 }
 
 .widget-pill-lbl {
   font-size: 11px;
-  color: #9aa2c7;
+  color: var(--w-secondary);
 }
 
 .widget-limit {
@@ -314,14 +348,14 @@ a { color: inherit; text-decoration: none; }
 
 .widget-limit-text {
   font-size: 10px;
-  color: #9aa2c7;
+  color: var(--w-secondary);
 }
 
 .widget-limit-bar {
   margin-top: 5px;
   height: 5px;
   border-radius: 999px;
-  background: #2d3359;
+  background: var(--w-track);
   overflow: hidden;
 }
 
