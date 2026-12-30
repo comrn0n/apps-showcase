@@ -6,12 +6,12 @@ Página de apresentação do app **Daily Usage** (Android), feita em **HTML + CS
 
 | Arquivo | Função |
 | --- | --- |
-| `index.html` | Estrutura da página (header, hero, recursos, privacidade, instalação, rodapé) |
+| `index.html` | Estrutura da página (header, hero, widget, recursos, instalação, rodapé) |
 | `styles.css` | Estilos + tema claro/escuro (cores do app) |
-| `main.js` | Renderiza os cards de recursos/passos e controla o tema |
+| `main.js` | Renderiza recursos/passos, controla o idioma (i18n) e o tema |
 | `favicon.svg` | Ícone do app |
 
-Para atualizar **textos, versão, recursos ou passos de instalação**, edite os arrays `FEATURES` e `STEPS` no `main.js`, e os textos fixos no `index.html`.
+As **traduções** ficam no objeto `I18N` do `main.js` (idiomas: `pt`, `en`, `es` e `fr`). Para atualizar textos, versão, recursos ou passos, edite esse dicionário e os textos fixos (marcados com `data-i18n`) no `index.html`.
 
 ## Como rodar localmente
 
@@ -58,3 +58,7 @@ A paleta segue as cores do **Daily Usage**:
 | Destaque (`accent`) | `#5B5BF0` | `#8F8FFF` |
 
 O tema claro/escuro é detectado automaticamente e também pode ser alternado pelo botão no cabeçalho (a preferência fica salva no `localStorage`).
+
+## Idiomas
+
+O site está disponível nos idiomas do app: **Português, English, Español e Français**. A detecção é automática (pelo idioma do navegador) e também há um seletor no cabeçalho com a opção **Auto**.
